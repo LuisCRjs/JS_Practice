@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: azure;
+    display: grid;
+    place-items: center;
+}
+
+.input {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    background-color: rgb(255, 255, 255);
+    max-width: 100%;
+    font-size: 1rem;
+}
+
+.btn{
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    background-color: rgb(24, 24, 170);
+    color: white;
+    font-weight: bold;
+}
+
+.btn:hover{
+    background-color: rgb(62, 62, 162);
+}
