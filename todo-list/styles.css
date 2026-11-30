@@ -31,3 +31,29 @@ body {
 .btn:hover{
     background-color: rgb(62, 62, 162);
 }
+
+.complete {
+    text-decoration: line-through;
+}
+
+.btn-complete{
+    border-radius: 0.5rem;
+    font-size: 15px;
+    padding: 5px;
+    color: white;
+    background-color: hwb(131 5% 46%);
+}
+.btn-complete:hover {
+    background-color: rgb(1, 29, 1);
+}
+
+.btn-delete{
+    border-radius: 0.5rem;
+    font-size: 15px;
+    padding: 5px;
+    color: white;
+    background-color: hwb(357 7% 16%);
+}
+.btn-delete:hover {
+    background-color: rgb(147, 16, 16);
+}
