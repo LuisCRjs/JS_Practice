@@ -1,7 +1,8 @@
-const button = document.querySelector('#create');
 const input = document.querySelector('.input');
 const list = document.querySelector('#todo');
-button.addEventListener('click', () => {
+const form = document.querySelector('form')
+form.addEventListener('submit', (event) => {
+    event.preventDefault()
     const value = input.value.trim();
     if (value.length > 0){
         const item = document.createElement('li');
@@ -23,8 +24,7 @@ button.addEventListener('click', () => {
         btn_d.addEventListener('click', () => {
             item.remove();
         })
-    }
-
+    } 
 })
 
 
