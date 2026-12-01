@@ -28,9 +28,13 @@ form.addEventListener('submit', (event) => {
         })
 
         btn_d.addEventListener('click', () => {
+            const position = tasks.indexOf(new_task)
             item.remove();
+            tasks.splice(position,1);
+            console.log(tasks);
         })
     } 
+    
 })
 
 
