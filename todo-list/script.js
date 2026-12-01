@@ -2,7 +2,6 @@ const input = document.querySelector('.input');
 const list = document.querySelector('#todo');
 const form = document.querySelector('form');
 let tasks = [];
-let id = 0;
 form.addEventListener('submit', (event) => {
     event.preventDefault()
     const value = input.value.trim();
