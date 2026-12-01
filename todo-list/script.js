@@ -1,7 +1,11 @@
 const input = document.querySelector('.input');
 const list = document.querySelector('#todo');
 const form = document.querySelector('form');
-let tasks = [];
+let tasks = JSON.parse(localStorage.getItem('tasks')) ?? [];
+
+function saveTasks(tasks) {
+    localStorage.setItem('tasks', JSON.stringify(tasks));
+}
 form.addEventListener('submit', (event) => {
     event.preventDefault()
     const value = input.value.trim();
@@ -21,20 +25,22 @@ form.addEventListener('submit', (event) => {
         tasks.push(new_task);
         console.log(tasks)
         input.value = ''
+        saveTasks(tasks);
         btn.addEventListener('click', () => {
             item.classList.toggle('complete');
             new_task.completada = !new_task.completada;
-            console.log(tasks)
+            console.log(tasks);
+            saveTasks(tasks);
         })
 
         btn_d.addEventListener('click', () => {
-            const position = tasks.indexOf(new_task)
+            const position = tasks.indexOf(new_task);
             item.remove();
             tasks.splice(position,1);
             console.log(tasks);
+            saveTasks(tasks);
         })
     } 
-    
 })
 
 
